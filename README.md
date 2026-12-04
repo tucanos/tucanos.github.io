@@ -3,7 +3,7 @@
 This repository contains the mdBook sources for the `tucanos` project:
 
 - Project: [tucanos](https://github.com/tucanos/tucanos)
-- Published docs: [https://tucanos.github.io](https://tucanos.github.io)
+- Benchmarks: [https://tucanos.github.io](https://tucanos.github.io/tucanos/dev/bench/)
 - Documentation engine: [mdBook](https://rust-lang.github.io/mdBook/)
 
 ## Quick start
