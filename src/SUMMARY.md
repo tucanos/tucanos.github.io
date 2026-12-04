@@ -36,11 +36,9 @@
     - [Cavities](cavities.md)
     - [Remeshing loop](remeshing_loop.md)
     - [Parallel remeshing](parallel_remeshing.md)
-  
-
-<!-- - [Benchmarks](benchmarks.md)
-  - [Square linear](benchmarks/square_linear/README.md)
-  - [Square iso](benchmarks/square_iso/README.md)
-  - [Cube linear](benchmarks/cube_linear/README.md)
-  - [Cube iso](benchmarks/cube_iso/README.md)
-  - [Cube cylinder](benchmarks/cube_cylinder/README.md) -->
+- [Benchmarks](benchmarks.md)
+  - [Square, anisotropic](benchmarks/square_linear/README.md)
+  - [Square, isotropic](benchmarks/square_iso/README.md)
+  - [Cube, anisotropic](benchmarks/cube_linear/README.md)
+  - [Cube, isotropic](benchmarks/cube_iso/README.md)
+  - [Cube-cylinder, anisotropic](benchmarks/cube_cylinder/README.md)
