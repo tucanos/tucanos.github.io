@@ -1,4 +1,4 @@
-# Spatial indices
+﻿# Spatial indices
 
 `tmesh` provides two complementary spatial indices for search, projection, and interpolation workflows.
 
@@ -95,7 +95,7 @@ let verts = [
 ];
 let elems = [[0, 1, 2], [3, 4, 5]];
 let etags = [1, 1];
-let faces: [[usize; 2]; 0] = [];
+let faces: [[u32; 2]; 0] = [];
 let ftags: [Tag; 0] = [];
 
 let surface = BoundaryMesh3d::from_slices(&verts, &elems, &etags, &faces, &ftags);
