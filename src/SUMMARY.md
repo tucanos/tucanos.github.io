@@ -36,6 +36,7 @@
     - [Cavities](cavities.md)
     - [Remeshing loop](remeshing_loop.md)
     - [Parallel remeshing](parallel_remeshing.md)
+    - [Periodic remeshing](periodic_remeshing.md)
   
 
 <!-- - [Benchmarks](benchmarks.md)
